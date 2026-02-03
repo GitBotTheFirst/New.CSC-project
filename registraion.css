@@ -1,0 +1,36 @@
+#registration_form_launch_wraper {
+    background: #008bdb5e;
+    width: 100%;
+    padding: 20px;
+    margin-top: 0px;
+    align-content: center;
+    display: flex;
+    position: sticky;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#registration_form_launch_container {
+    width: 700px;
+    font-size: large;
+}
+
+#registration_form_launch_container p{
+    color: aliceblue;
+    float: left;
+}
+
+#registration_form_launch_container button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    float: right;
+    font-size: large;
+    color: #156dc5;
+    background-color: #ffffff;
+}
+
+#registration_form_launch_container button:hover{
+    background: #156dc5;
+    color: aliceblue;
+}

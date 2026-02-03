@@ -1,0 +1,280 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #156dc5;
+    line-height: 1.6;
+}
+
+/* --- Navigation --- */
+header {
+    background: #008adb;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    padding: 8px 15px;
+
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: white;
+    border-bottom: 2px solid #f8f8f8;
+}
+
+#sing_in {
+    color: #fff;
+    background-color: #2980b9;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 15px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    align-self: center;
+}
+
+#sing_in:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#events_h2 {
+    letter-spacing: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #3498db;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Notices Section */
+.notices-section {
+    background: rgb(1, 52, 123);
+    transition: background-image 1s ease-in-out;
+    background-size: cover;
+    padding: 40px 20px 30px;
+    text-align: center;
+}
+
+/* Notices Background Section*/
+.bg-1 {
+    background-image: url(images/events/theertha.png);
+    object-fit: cover;
+
+}
+
+.bg-2 {
+    background-image: url(images/events/samprapthi.png);
+    background-size: cover;
+
+}
+
+.bg-3 {
+    background-image: url(images/events/symposium.jpeg);
+    background-size: cover;
+
+}
+
+.notices-section h2 {
+    color: #d0d8df;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.notices-container {
+    /*background-color: rebeccapurple;*/
+    max-width: 1030px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    text-align: left;
+}
+
+.notices-wrapper {
+    /*background-color: aqua;*/
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.notice {
+    transition: 1s;
+    display: none;
+    background: rgb(255, 255, 255);
+    opacity: 0.3;
+    padding: 70px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin: 0 20px;
+}
+
+.notice:hover {
+    opacity: 1.0;
+    transition: 1s;
+}
+
+.notice.active {
+    display: block;
+}
+
+.notice h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.notice p {
+    color: #666;
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+.nav-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 25px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 20px;
+    position: absolute;
+    top: 35%;
+    z-index: 1;
+
+}
+
+.nav-btn:hover {
+    background: #2980b9;
+}
+
+.prev-btn {
+    left: -15px;
+}
+
+.next-btn {
+    right: -15px;
+}
+
+/* Content Layout */
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.section-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.section-link:hover .section-box {
+    transform: translateY(-5px);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #2c3e50;
+    color: white;
+    margin-top: 20px;
+}
+
+/*Gallery Images*/
+.gallery_img img:hover {
+    transform: scale(1.04);
+    border-bottom: solid 5px rgba(51, 51, 51, 0.36);
+    border-radius: 10px;
+}
+
+.gallery_img img {
+    object-fit: cover;
+}
+
+#gallery {
+    height: 600px;
+}
+
+#imgg2 {
+    float: right;
+    width: 50%;
+}
+
+#imgg3 {
+    height: 235px;
+}
+
+#img_1 {
+    float: left;
+    width: 50%;
+    height: 470px;
+}
+
+#img_2 {
+    width: 50%;
+    float: left;
+    height: 235px;
+}
+
+#img_3 {
+    width: 50%;
+    float: right;
+    height: 235px;
+}
+
+#img_4 {
+    width: 100%;
+    height: 235px;
+}

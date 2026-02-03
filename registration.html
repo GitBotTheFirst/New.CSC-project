@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Registration | UniEvents</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="registraion.css">
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">EMS Ruhuna</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="registration.html" class="active">Registration</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="renting.html">Renting</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content-wrapper">
+        <h2>Event Registration Process</h2>
+        <div>
+            <p>
+                The event registration process in the Event Management System allows participants to easily enroll in an
+                event through a structured and user-friendly workflow. Interested users begin by selecting their desired
+                event from the list of available events and reviewing event details such as date, time, venue, agenda,
+                and registration requirements.
+                <br>
+                To register, participants complete an online registration form by providing required information such as
+                name, contact details, organization, and any event-specific preferences. The system validates the
+                entered information to ensure accuracy and completeness before submission.
+                <br>
+                Once the registration form is successfully submitted, the system records the participant details in
+                the event database and generates a confirmation. Depending on the event type, the process may include
+                payment handling, where users are securely redirected to a payment gateway and receive confirmation upon
+                successful payment.
+                <br>
+                After registration, participants receive an automated confirmation message via email or SMS containing
+                event details, registration ID, and additional instructions. Event organizers can monitor registrations
+                in real time, manage attendee data, and generate reports through the system administrative dashboard.
+                <br>
+                This streamlined registration process improves efficiency, reduces manual effort, and ensures accurate
+                participant management for both attendees and organizers.
+            </p>
+        </div>
+    </div>
+
+    <div id="form_blur_background">
+        <form class="form-group" id="registration_form">
+            <h3 style="margin-top: 0; color: #2c3e50; text-align: center; border-bottom: 2px solid #3498db; padding-bottom: 10px;">Register New Event</h3>
+            
+            <div class="lable_wrapper">
+                <label>Event Name <span style="color: red;">*</span></label>
+                <input type="text" placeholder="e.g., Annual Tech Fest" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Event Category <span style="color: red;">*</span></label>
+                <select required>
+                    <option value="">-- Select Category --</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="seminar">Seminar</option>
+                    <option value="musical">Musical</option>
+                    <option value="sports">Sports</option>
+                    <option value="cultural">Cultural</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Organizer Name <span style="color: red;">*</span></label>
+                <input type="text" placeholder="Full name" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Venue <span style="color: red;">*</span></label>
+                <input type="text" placeholder="Location of event" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Event Date <span style="color: red;">*</span></label>
+                <input type="date" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Event Time</label>
+                <input type="time">
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Contact Number <span style="color: red;">*</span></label>
+                <input type="tel" placeholder="e.g., 0701234567" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Email Address <span style="color: red;">*</span></label>
+                <input type="email" placeholder="e.g., organizer@email.com" required>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Expected Audience</label>
+                <input type="number" placeholder="Estimated number of attendees" min="1">
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Event Description</label>
+                <textarea rows="3" placeholder="Brief description of the event..."></textarea>
+            </div>
+
+            <div class="lable_wrapper">
+                <label>Budget Required (LKR)</label>
+                <input type="number" placeholder="Estimated budget" min="0">
+            </div>
+
+            <div class="form-buttons">
+                <button type="button" class="btn btn-secondary" onclick="closeForm()">Close</button>
+                <button type="submit" class="btn btn-primary">Submit Event Proposal</button>
+            </div>
+        </form>
+    </div>
+
+    <dvi id="registration_form_launch_wraper">
+        <div id="registration_form_launch_container">
+            <p>
+                If you have clearly understood the event registration process.
+            </p>
+            <button id="registration_form_launch" onclick="openForm()">Register an event</button>
+        </div>
+    </dvi>
+    <footer style="margin-top: 0px;">
+        <p>&copy; CSC113a L1S1 Project 2025 <br>
+            University of Ruhuna | All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

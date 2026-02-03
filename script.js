@@ -1,3 +1,8 @@
+//User management section
+var UserID = "guest";
+
+
+
 function openForm() {
   document.getElementById("form_blur_background").style.display = "block";
   document.getElementById("registration_form_launch_wraper").style.display = "none";
@@ -8,6 +13,8 @@ function closeForm() {
   document.getElementById("registration_form_launch_wraper").style.display = "block";
 }
 
+
+//Sing in form
 function openForm_sing_in() {
   document.getElementById("sign_in_form_blur_background").style.display = "block";
 }
@@ -15,6 +22,24 @@ function openForm_sing_in() {
 function closeForm_sing_in() {
   document.getElementById("sign_in_form_blur_background").style.display = "none";
 }
+
+function validate_signin() {
+  let SCnum = document.getElementById("SCnum").value;
+  let SCpwd = document.getElementById("SCpwd").value;
+  if(SCnum != "SC202414230"){
+    window.alert("User not found");
+  }else{
+    if(SCpwd != "bcspwd"){
+      window.alert("Password invalid");
+    }else{
+      closeForm_sing_in()
+      alert("Wellcome "+ SCnum);
+    }
+  }
+}
+
+
+
 
 //change background
 document.addEventListener('DOMContentLoaded', (event) => {
@@ -39,6 +64,6 @@ document.addEventListener('DOMContentLoaded', (event) => {
     container.classList.add(backgroundClasses[currentIndex]);
   }
   setInterval(() => {
-            changeBackground()
-        }, 9000);
+    changeBackground()
+  }, 9000);
 });

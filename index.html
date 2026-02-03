@@ -128,18 +128,19 @@
         <form class="form-group" id="registration_form">
             <div class="lable_wrapper">
                 <label>Student Number</label>
-                <input type="text" placeholder="SCXXXXXXXX">
+                <input id="SCnum" type="text" placeholder="SCXXXXXXXX">
             </div>
             <div class="lable_wrapper">
                 <label>Password</label>
-                <input type="password">
+                <input id="SCpwd" type="password">
             </div>
             <div style="justify-self: center;">
-                <button class="btn" onclick="closeForm_sing_in()">Close</button>
-                <button type="submit" class="btn">Sign in</button>
+                <button type="button" class="btn" onclick="closeForm_sing_in()">Close</button>
+                <button type="button" class="btn" onclick="validate_signin()">Sign in</button>
             </div>
         </form>
     </div>
+    <!---Sign in form end-->
 
     <footer>
         <p>&copy; CSC113a 1L1S Project 2025 <br>

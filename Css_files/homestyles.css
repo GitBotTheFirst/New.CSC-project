@@ -53,7 +53,7 @@ header {
     border-bottom: 2px solid #f8f8f8;
 }
 
-#sing_in {
+#sing_in,#singed_in {
     color: #fff;
     background-color: #2980b9;
     padding: 10px 22px;
@@ -69,6 +69,15 @@ header {
 }
 
 #sing_in:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+#singed_in{
+    display: none;
+}
+
+#singed_in:hover{
     background-color: #2980b9;
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);

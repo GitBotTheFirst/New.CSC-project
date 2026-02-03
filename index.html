@@ -29,6 +29,9 @@
 </head>
 
 <body>
+    <script src="script.js">
+        check_user_status();
+    </script>
     <header>
         <nav class="navbar">
             <div class="logo">EMS Ruhuna</div>
@@ -40,10 +43,10 @@
                 <li><a href="renting.html">Renting</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><button id="sing_in" onclick="openForm_sing_in()">Sign in</button></li>
+                <li><button id="singed_in" onmouseover="login_mouseover(this)" onmouseout="login_mouseout(this)" onclick="logout_c()">SC14230</button></li>
             </ul>
         </nav>
     </header>
-    <script src="script.js"></script>
     <!-- Notices Section -->
     <section class="notices-section">
         <h2 id="events_h2">Events</h2>

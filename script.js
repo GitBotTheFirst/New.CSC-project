@@ -1,10 +1,12 @@
 //User management section
-var UserID = "guest";
+var UserID;
 function check_user_status() {
   if (UserID == "client") {
-    window.location.replace('client/client_index.html');
+    document.getElementById("singed_in").style.display = "block";
+    document.getElementById("sing_in").style.display = "none";
   } else if (UserID == "guest") {
-    window.location.replace('/index.html');
+    document.getElementById("sing_in").style.display = "block";
+    document.getElementById("singed_in").style.display = "none";
   }
 }
 

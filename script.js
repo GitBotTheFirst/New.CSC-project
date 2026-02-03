@@ -4,7 +4,7 @@ function check_user_status() {
   if (UserID == "client") {
     window.location.replace('client/client_index.html');
   } else if (UserID == "guest") {
-    window.location.replace('index.html');
+    window.location.replace('/index.html');
   }
 }
 

@@ -1,5 +1,5 @@
 //User management section
-var UserID;
+let UserID = "guest";
 function check_user_status() {
   if (UserID == "client") {
     document.getElementById("singed_in").style.display = "block";
@@ -27,7 +27,6 @@ function closeForm() {
   document.getElementById("form_blur_background").style.display = "none";
   document.getElementById("registration_form_launch_wraper").style.display = "block";
 }
-
 
 //Sing in form
 function openForm_sing_in() {
@@ -59,31 +58,3 @@ function logout_c(){
   UserID = "guest";
   check_user_status();
 }
-
-
-//change background
-document.addEventListener('DOMContentLoaded', (event) => {
-  const backgroundClasses = ['Css_files/bg-1', 'Css_files/homestyles.css/bg-2', 'Css_files/homestyles.css/bg-3'];
-  let currentIndex = 0;
-  const container = document.querySelector('.notices-section');
-
-  // Set the initial background image
-  container.classList.add(backgroundClasses[currentIndex]);
-
-  // Function to change the background image
-  function changeBackground(direction) {
-    // Remove the current class
-    //container[currentIndex].classList.remove(backgroundClasses[currentIndex]);
-    container.classList.remove(backgroundClasses[currentIndex]);
-
-    // Move to the next index, or loop back to 0 if at the end
-    currentIndex = (currentIndex + 1) % backgroundClasses.length;
-
-    // Add the new class
-    //container[currentIndex].classList.add(backgroundClasses[currentIndex]);
-    container.classList.add(backgroundClasses[currentIndex]);
-  }
-  setInterval(() => {
-    changeBackground()
-  }, 9000);
-});

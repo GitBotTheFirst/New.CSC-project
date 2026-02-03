@@ -53,7 +53,8 @@ header {
     border-bottom: 2px solid #f8f8f8;
 }
 
-#sing_in,#singed_in {
+#sing_in,
+#singed_in {
     color: #fff;
     background-color: #2980b9;
     padding: 10px 22px;
@@ -73,11 +74,16 @@ header {
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
-#singed_in{
+
+#singed_in {
     display: none;
 }
 
-#singed_in:hover{
+#sing_in {
+    display: block;
+}
+
+#singed_in:hover {
     background-color: #2980b9;
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
@@ -100,29 +106,11 @@ header {
 /* Notices Section */
 .notices-section {
     background: rgb(1, 52, 123);
+    background-image: url('/images/home/hero-image.jpg');
     transition: background-image 1s ease-in-out;
     background-size: cover;
     padding: 40px 20px 30px;
     text-align: center;
-}
-
-/* Notices Background Section*/
-.bg-1 {
-    background-image: url(images/events/theertha.png);
-    object-fit: cover;
-
-}
-
-.bg-2 {
-    background-image: url(images/events/samprapthi.png);
-    background-size: cover;
-
-}
-
-.bg-3 {
-    background-image: url(images/events/symposium.jpeg);
-    background-size: cover;
-
 }
 
 .notices-section h2 {

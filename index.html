@@ -29,9 +29,7 @@
 </head>
 
 <body>
-    <script src="script.js">
-        check_user_status();
-    </script>
+    <script></script>
     <header>
         <nav class="navbar">
             <div class="logo">EMS Ruhuna</div>
@@ -43,7 +41,8 @@
                 <li><a href="renting.html">Renting</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><button id="sing_in" onclick="openForm_sing_in()">Sign in</button></li>
-                <li><button id="singed_in" onmouseover="login_mouseover(this)" onmouseout="login_mouseout(this)" onclick="logout_c()">SC14230</button></li>
+                <li><button id="singed_in" onmouseover="login_mouseover(this)" onmouseout="login_mouseout(this)"
+                        onclick="logout_c()">SC14230</button></li>
             </ul>
         </nav>
     </header>
@@ -51,8 +50,7 @@
     <section class="notices-section">
         <h2 id="events_h2">Events</h2>
         <div class="notices-container">
-            <button class="nav-btn prev-btn" id="prevButton"
-                onclick="changeNotice(-1),changeBackground(-1)">&#10094;</button>
+            <button class="nav-btn prev-btn" id="prevButton" onclick="changeNotice(-1)">&#10094;</button>
             <div class="notices-wrapper">
                 <a href="events.html" style="text-decoration: none;">
                     <div class="notice active">
@@ -78,8 +76,7 @@
                     </div>
                 </a>
             </div>
-            <button class="nav-btn next-btn" id="nextButton"
-                onclick="changeNotice(1),changeBackground(1)">&#10095;</button>
+            <button class="nav-btn next-btn" id="nextButton" onclick="changeNotice(1)">&#10095;</button>
         </div>
     </section>
 

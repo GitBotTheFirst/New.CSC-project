@@ -1,7 +1,20 @@
 //User management section
 var UserID = "guest";
+function check_user_status() {
+  if (UserID == "client") {
+    window.location.replace('client_index.html');
+  } else if (UserID == "guest") {
+    window.location.replace('index.html');
+  }
+}
 
+function login_mouseover(element) {
+  element.innerHTML = "Logout";
+}
 
+function login_mouseout(element) {
+  element.innerHTML = "SC14230";
+}
 
 function openForm() {
   document.getElementById("form_blur_background").style.display = "block";
@@ -26,24 +39,30 @@ function closeForm_sing_in() {
 function validate_signin() {
   let SCnum = document.getElementById("SCnum").value;
   let SCpwd = document.getElementById("SCpwd").value;
-  if(SCnum != "SC202414230"){
+  if (SCnum != "SC14230") {
     window.alert("User not found");
-  }else{
-    if(SCpwd != "bcspwd"){
+  } else {
+    if (SCpwd != "bcspwd") {
       window.alert("Password invalid");
-    }else{
-      closeForm_sing_in()
-      alert("Wellcome "+ SCnum);
+    } else {
+      UserID = "client"
+      closeForm_sing_in();
+      check_user_status();
+      alert("Wellcome " + SCnum);
     }
   }
 }
 
+function logout_c(){
+  UserID = "guest";
+  check_user_status();
 
+}
 
 
 //change background
 document.addEventListener('DOMContentLoaded', (event) => {
-  const backgroundClasses = ['bg-1', 'bg-2', 'bg-3'];
+  const backgroundClasses = ['Css_files/homestyles.css/bg-1', 'Css_files/homestyles.css/bg-2', 'Css_files/homestyles.css/bg-3'];
   let currentIndex = 0;
   const container = document.querySelector('.notices-section');
 

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | UniEvents</title>
+    <link rel="stylesheet" href="Css_files/homestyles.css">
+    <link rel="stylesheet" href="Css_files/form.css">
+    <style>
+        #meet_the_team {
+            float: right;
+            background: #3498db;
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        #meet_the_team:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">EMS Ruhuna</div>
+            <ul class="nav-links">
+                <li><a href="client_index.html" class="active">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="renting.html">Renting</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><button id="sing_in" onmouseover="login_mouseover(this)" onmouseout="login_mouseout(this)" onclick="logout_c()">SC14230</button></li>
+            </ul>
+        </nav>
+    </header>
+    <script src="script.js"></script>
+    <!-- Notices Section -->
+    <section class="notices-section">
+        <h2 id="events_h2">Events</h2>
+        <div class="notices-container">
+            <button class="nav-btn prev-btn" id="prevButton"
+                onclick="changeNotice(-1),changeBackground(-1)">&#10094;</button>
+            <div class="notices-wrapper">
+                <a href="events.html" style="text-decoration: none;">
+                    <div class="notice active">
+                        <h2>Theertha '25</h2>
+                        <p>Date: February 15, 2026 | Time: 4:00 PM Onwards</p>
+                        <p>Location: Open Theatre</p>
+                        <p>Experience the rhythm of campus! Join us for a night of live bands, hit covers,
+                            and high-energy performances. Don’t miss the biggest musical event of the semester!</p>
+                    </div>
+                    <div class="notice">
+                        <h2>Samprapthi '26</h2>
+                        <p>Date: March 20, 2026 | Time: 6:00 PM</p>
+                        <p>Location: Science Faculty Complex</p>
+                        <p>An intimate evening of acoustic sets and soulful melodies.
+                            Come support our local student talent for a night of great music and good vibes.</p>
+                    </div>
+                    <div class="notice">
+                        <h2>Symposium '26</h2>
+                        <p>Date: February 22, 2026 | Time: 08:00 AM</p>
+                        <p>Location: PAP Auditorium</p>
+                        <p>A showcase of curiosity and discovery. Come witness the
+                            best academic posters and live demonstrations from across all departments.</p>
+                    </div>
+                </a>
+            </div>
+            <button class="nav-btn next-btn" id="nextButton"
+                onclick="changeNotice(1),changeBackground(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <a href="gallery.html" class="section-link">
+            <div id="gallery" class="section-box">
+                <h2>Event Gallery</h2>
+                <p>Glimpses of our past successful workshops and concerts.</p>
+                <div id="imgg1">
+                    <div class="gallery_img">
+                        <img src="images/gallery/raveen.jpeg" alt="Event 1" id="img_1">
+                    </div>
+                    <div id="imgg2">
+                        <div id="imgg3">
+                            <div class="gallery_img">
+                                <img src="images/gallery/facultyday2.jpeg" alt="Event 1" id="img_2">
+                            </div>
+                            <div class="gallery_img">
+                                <img src="images/gallery/symposium3.jpeg" alt="Event 1" id="img_3">
+                            </div>
+                        </div>
+                        <div class="gallery_img">
+                            <img src="images/gallery/symposium1.jpeg" alt="Event 1" id="img_4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+
+        <div id="about" class="section-box">
+            <h2>About Us</h2>
+            <p>Created by students, for students, UniEvents is your central hub for everything happening on campus.
+                We know how hard it can be to keep track of club meetings, concerts, and workshops, so we built a
+                space where you can find it all. Our mission is to ensure that no student misses out on the
+                incredible
+                opportunities and memories our university has to offer.
+
+            </p>
+            <a id="meet_the_team" href="about.html">Meet the team</a>
+        </div>
+
+
+    </main>
+
+    <!--Sign in form-->
+    <div id="sign_in_form_blur_background">
+        <form class="form-group" id="registration_form">
+            <div class="lable_wrapper">
+                <label>Student Number</label>
+                <input id="SCnum" type="text" placeholder="SCXXXXXXXX">
+            </div>
+            <div class="lable_wrapper">
+                <label>Password</label>
+                <input id="SCpwd" type="password">
+            </div>
+            <div style="justify-self: center;">
+                <button type="button" class="btn" onclick="closeForm_sing_in()">Close</button>
+                <button type="button" class="btn" onclick="validate_signin()">Sign in</button>
+            </div>
+        </form>
+    </div>
+    <!---Sign in form end-->
+
+    <footer>
+        <p>&copy; CSC113a 1L1S Project 2025 <br>
+            University of Ruhuna | All rights reserved.</p>
+    </footer>
+
+    <script>
+        let currentNotice = 0;
+        const notices = document.querySelectorAll('.notice');
+
+        function changeNotice(direction) {
+            notices[currentNotice].classList.remove('active');
+            currentNotice = (currentNotice + direction + notices.length) % notices.length;
+            notices[currentNotice].classList.add('active');
+        }
+
+        // Auto-change notices every 5 seconds (optional)
+        setInterval(() => {
+            changeNotice(1);
+        }, 9000);
+    </script>
+
+</body>
+
+</html>

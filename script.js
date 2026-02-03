@@ -2,7 +2,7 @@
 var UserID = "guest";
 function check_user_status() {
   if (UserID == "client") {
-    window.location.replace('client_index.html');
+    window.location.replace('client/client_index.html');
   } else if (UserID == "guest") {
     window.location.replace('index.html');
   }
@@ -56,13 +56,12 @@ function validate_signin() {
 function logout_c(){
   UserID = "guest";
   check_user_status();
-
 }
 
 
 //change background
 document.addEventListener('DOMContentLoaded', (event) => {
-  const backgroundClasses = ['Css_files/homestyles.css/bg-1', 'Css_files/homestyles.css/bg-2', 'Css_files/homestyles.css/bg-3'];
+  const backgroundClasses = ['Css_files/bg-1', 'Css_files/homestyles.css/bg-2', 'Css_files/homestyles.css/bg-3'];
   let currentIndex = 0;
   const container = document.querySelector('.notices-section');
 
